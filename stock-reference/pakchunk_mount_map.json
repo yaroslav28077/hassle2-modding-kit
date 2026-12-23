@@ -1,0 +1,7097 @@
+[
+  {
+    "name": "pakchunk0-Windows",
+    "pak_files_sample": [
+      "Engine/GlobalShaderCache-PCD3D_ES3_1.bin",
+      "Engine/GlobalShaderCache-PCD3D_SM5.bin",
+      "Engine/GlobalShaderCache-PCD3D_SM6.bin",
+      "Engine/Config/Base.ini",
+      "Engine/Config/BaseCompat.ini",
+      "Engine/Config/BaseDeviceProfiles.ini",
+      "Engine/Config/BaseEngine.ini",
+      "Engine/Config/BaseGame.ini",
+      "Engine/Config/BaseGameUserSettings.ini",
+      "Engine/Config/BaseHardware.ini"
+    ],
+    "pak_size": 31472448,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../",
+    "entry_count": 1831,
+    "ucas_size": 229422896,
+    "utoc_size": 248272,
+    "utoc_version": 8,
+    "utoc_entry_count": 2271,
+    "utoc_block_count": 7170,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x81e4dd3d9595e447"
+  },
+  {
+    "name": "pakchunk0_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk0-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk0-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk0-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 9917,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 12621024,
+    "utoc_size": 45752,
+    "utoc_version": 8,
+    "utoc_entry_count": 710,
+    "utoc_block_count": 863,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6fa258e6e348c9a6"
+  },
+  {
+    "name": "pakchunk1-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 18138928,
+    "utoc_size": 326377,
+    "utoc_version": 8,
+    "utoc_entry_count": 3833,
+    "utoc_block_count": 3859,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2fe6543b64771299"
+  },
+  {
+    "name": "pakchunk2-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk2-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk2-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk2-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3273,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 91907264,
+    "utoc_size": 350449,
+    "utoc_version": 8,
+    "utoc_entry_count": 3588,
+    "utoc_block_count": 5271,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x910c1876f4e43276"
+  },
+  {
+    "name": "pakchunk3-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk3-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk3-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk3-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3285,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 95130512,
+    "utoc_size": 345604,
+    "utoc_version": 8,
+    "utoc_entry_count": 3609,
+    "utoc_block_count": 5369,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7a5be2e29dc2845e"
+  },
+  {
+    "name": "pakchunk4-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk4-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk4-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk4-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3277,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 95290512,
+    "utoc_size": 338300,
+    "utoc_version": 8,
+    "utoc_entry_count": 3441,
+    "utoc_block_count": 5185,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x86f058ed36d4830"
+  },
+  {
+    "name": "pakchunk5-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk5-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk5-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk5-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2221,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 69880784,
+    "utoc_size": 258531,
+    "utoc_version": 8,
+    "utoc_entry_count": 2710,
+    "utoc_block_count": 3942,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe0ee1037407d3a85"
+  },
+  {
+    "name": "pakchunk6-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk6-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk6-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk6-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1679,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 50175520,
+    "utoc_size": 186960,
+    "utoc_version": 8,
+    "utoc_entry_count": 1888,
+    "utoc_block_count": 2646,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe33b815626e160f2"
+  },
+  {
+    "name": "pakchunk7-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 40300032,
+    "utoc_size": 179734,
+    "utoc_version": 8,
+    "utoc_entry_count": 1804,
+    "utoc_block_count": 2309,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x11516b355cc9474"
+  },
+  {
+    "name": "pakchunk8-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 68558336,
+    "utoc_size": 189909,
+    "utoc_version": 8,
+    "utoc_entry_count": 1823,
+    "utoc_block_count": 3049,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf4a2cf2179dd701a"
+  },
+  {
+    "name": "pakchunk9-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 72017408,
+    "utoc_size": 202619,
+    "utoc_version": 8,
+    "utoc_entry_count": 1918,
+    "utoc_block_count": 3284,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x676610ff34fe95a6"
+  },
+  {
+    "name": "pakchunk10-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 67104256,
+    "utoc_size": 198306,
+    "utoc_version": 8,
+    "utoc_entry_count": 1971,
+    "utoc_block_count": 3141,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x390619b9e9187762"
+  },
+  {
+    "name": "pakchunk11-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 87793152,
+    "utoc_size": 203485,
+    "utoc_version": 8,
+    "utoc_entry_count": 1972,
+    "utoc_block_count": 3508,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x571905afc1c5d3d4"
+  },
+  {
+    "name": "pakchunk12-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 98264576,
+    "utoc_size": 201409,
+    "utoc_version": 8,
+    "utoc_entry_count": 1980,
+    "utoc_block_count": 3578,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7d538be6a5fc31a"
+  },
+  {
+    "name": "pakchunk13-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 108901888,
+    "utoc_size": 201745,
+    "utoc_version": 8,
+    "utoc_entry_count": 1958,
+    "utoc_block_count": 3757,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x8912a452618dc69f"
+  },
+  {
+    "name": "pakchunk14-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 61978112,
+    "utoc_size": 191528,
+    "utoc_version": 8,
+    "utoc_entry_count": 1936,
+    "utoc_block_count": 2853,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xdb070a17507622"
+  },
+  {
+    "name": "pakchunk15-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 66063872,
+    "utoc_size": 187369,
+    "utoc_version": 8,
+    "utoc_entry_count": 1902,
+    "utoc_block_count": 3014,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x95b0739e4b3ab63d"
+  },
+  {
+    "name": "pakchunk16-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 69993984,
+    "utoc_size": 194994,
+    "utoc_version": 8,
+    "utoc_entry_count": 1905,
+    "utoc_block_count": 3200,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe48c0439e107028e"
+  },
+  {
+    "name": "pakchunk17-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 69047808,
+    "utoc_size": 175443,
+    "utoc_version": 8,
+    "utoc_entry_count": 1721,
+    "utoc_block_count": 3047,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7897b8bd356475dd"
+  },
+  {
+    "name": "pakchunk18-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 88716800,
+    "utoc_size": 209987,
+    "utoc_version": 8,
+    "utoc_entry_count": 1942,
+    "utoc_block_count": 3771,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xb9fe64179482fb3a"
+  },
+  {
+    "name": "pakchunk19-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 75369984,
+    "utoc_size": 201591,
+    "utoc_version": 8,
+    "utoc_entry_count": 1974,
+    "utoc_block_count": 3463,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1c6aa892131770b6"
+  },
+  {
+    "name": "pakchunk20-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 49327616,
+    "utoc_size": 188098,
+    "utoc_version": 8,
+    "utoc_entry_count": 1896,
+    "utoc_block_count": 2753,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2628b4310249af2e"
+  },
+  {
+    "name": "pakchunk21-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 67362304,
+    "utoc_size": 196441,
+    "utoc_version": 8,
+    "utoc_entry_count": 1933,
+    "utoc_block_count": 3239,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5feb6d53cb421fe9"
+  },
+  {
+    "name": "pakchunk22-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 74993152,
+    "utoc_size": 189535,
+    "utoc_version": 8,
+    "utoc_entry_count": 1946,
+    "utoc_block_count": 3207,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x829586bd078c42b2"
+  },
+  {
+    "name": "pakchunk23-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 67696128,
+    "utoc_size": 184308,
+    "utoc_version": 8,
+    "utoc_entry_count": 1853,
+    "utoc_block_count": 3119,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x516a1191356f6934"
+  },
+  {
+    "name": "pakchunk24-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 53601792,
+    "utoc_size": 192087,
+    "utoc_version": 8,
+    "utoc_entry_count": 1947,
+    "utoc_block_count": 2650,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf1391f90358ad03b"
+  },
+  {
+    "name": "pakchunk25-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 79390208,
+    "utoc_size": 203246,
+    "utoc_version": 8,
+    "utoc_entry_count": 1959,
+    "utoc_block_count": 3259,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2a0f8115c7b83e31"
+  },
+  {
+    "name": "pakchunk26-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 84616704,
+    "utoc_size": 199972,
+    "utoc_version": 8,
+    "utoc_entry_count": 1970,
+    "utoc_block_count": 3306,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x595391203e3b7bc7"
+  },
+  {
+    "name": "pakchunk27-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 92513792,
+    "utoc_size": 201959,
+    "utoc_version": 8,
+    "utoc_entry_count": 1988,
+    "utoc_block_count": 3609,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x884aa7125f368639"
+  },
+  {
+    "name": "pakchunk28-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 90672640,
+    "utoc_size": 210512,
+    "utoc_version": 8,
+    "utoc_entry_count": 1974,
+    "utoc_block_count": 3706,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x838c673bd44aaab"
+  },
+  {
+    "name": "pakchunk29-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 49976832,
+    "utoc_size": 189537,
+    "utoc_version": 8,
+    "utoc_entry_count": 1935,
+    "utoc_block_count": 2551,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9ab9bf8b82be53f7"
+  },
+  {
+    "name": "pakchunk30-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 72820224,
+    "utoc_size": 197209,
+    "utoc_version": 8,
+    "utoc_entry_count": 1962,
+    "utoc_block_count": 3149,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbab73e5413a0199"
+  },
+  {
+    "name": "pakchunk31-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 92341760,
+    "utoc_size": 200546,
+    "utoc_version": 8,
+    "utoc_entry_count": 1973,
+    "utoc_block_count": 3409,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x21ad7d9abe273b91"
+  },
+  {
+    "name": "pakchunk32-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 70800896,
+    "utoc_size": 198092,
+    "utoc_version": 8,
+    "utoc_entry_count": 1932,
+    "utoc_block_count": 3095,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x617c1a0e493532f1"
+  },
+  {
+    "name": "pakchunk33-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 95665664,
+    "utoc_size": 200504,
+    "utoc_version": 8,
+    "utoc_entry_count": 1947,
+    "utoc_block_count": 3557,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5f613ab60cd3c4eb"
+  },
+  {
+    "name": "pakchunk34-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 70745600,
+    "utoc_size": 182448,
+    "utoc_version": 8,
+    "utoc_entry_count": 1757,
+    "utoc_block_count": 3067,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xc74b837c4dd6173f"
+  },
+  {
+    "name": "pakchunk35-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 78434576,
+    "utoc_size": 160339,
+    "utoc_version": 8,
+    "utoc_entry_count": 1156,
+    "utoc_block_count": 5391,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x48fa01737e79072a"
+  },
+  {
+    "name": "pakchunk35_s1-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 42208224,
+    "utoc_size": 125813,
+    "utoc_version": 8,
+    "utoc_entry_count": 760,
+    "utoc_block_count": 5048,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa3d8cd09ee18279"
+  },
+  {
+    "name": "pakchunk35_s2-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 6732656,
+    "utoc_size": 9438,
+    "utoc_version": 8,
+    "utoc_entry_count": 29,
+    "utoc_block_count": 553,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xcd0748f920e95e6"
+  },
+  {
+    "name": "pakchunk36-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 63999648,
+    "utoc_size": 126264,
+    "utoc_version": 8,
+    "utoc_entry_count": 765,
+    "utoc_block_count": 5089,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x479da5bb283a25b"
+  },
+  {
+    "name": "pakchunk36_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk36-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk36-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk36-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1178,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 14851200,
+    "utoc_size": 40929,
+    "utoc_version": 8,
+    "utoc_entry_count": 263,
+    "utoc_block_count": 1559,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa098fc346ab6f213"
+  },
+  {
+    "name": "pakchunk37-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk37-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk37-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk37-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3640,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 24603552,
+    "utoc_size": 162344,
+    "utoc_version": 8,
+    "utoc_entry_count": 1670,
+    "utoc_block_count": 2203,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe650b25c9fc06272"
+  },
+  {
+    "name": "pakchunk38-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk38-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk38-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk38-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3640,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 64550832,
+    "utoc_size": 237620,
+    "utoc_version": 8,
+    "utoc_entry_count": 2432,
+    "utoc_block_count": 4355,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x490bea9542e97208"
+  },
+  {
+    "name": "pakchunk39-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk39-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk39-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk39-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3640,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 89870064,
+    "utoc_size": 271508,
+    "utoc_version": 8,
+    "utoc_entry_count": 2749,
+    "utoc_block_count": 5151,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x331a4a839dafaf81"
+  },
+  {
+    "name": "pakchunk40-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk40-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk40-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk40-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2706,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 108807136,
+    "utoc_size": 300482,
+    "utoc_version": 8,
+    "utoc_entry_count": 3014,
+    "utoc_block_count": 5965,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1c7dd87c2be4c9a8"
+  },
+  {
+    "name": "pakchunk41-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk41-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk41-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk41-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2562,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 76416288,
+    "utoc_size": 239368,
+    "utoc_version": 8,
+    "utoc_entry_count": 2377,
+    "utoc_block_count": 4372,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x51285aa8d559b23a"
+  },
+  {
+    "name": "pakchunk42-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk42-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk42-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk42-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3640,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 73201552,
+    "utoc_size": 228545,
+    "utoc_version": 8,
+    "utoc_entry_count": 2258,
+    "utoc_block_count": 4129,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf082951a119ea387"
+  },
+  {
+    "name": "pakchunk43-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk43-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk43-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk43-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2706,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 36820784,
+    "utoc_size": 156432,
+    "utoc_version": 8,
+    "utoc_entry_count": 1558,
+    "utoc_block_count": 2541,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5f4e63a1984e05e7"
+  },
+  {
+    "name": "pakchunk44-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk44-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk44-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk44-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2706,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 15447696,
+    "utoc_size": 143542,
+    "utoc_version": 8,
+    "utoc_entry_count": 1421,
+    "utoc_block_count": 1638,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7e49b524095070c3"
+  },
+  {
+    "name": "pakchunk45-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk45-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk45-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk45-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3640,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 15732208,
+    "utoc_size": 146841,
+    "utoc_version": 8,
+    "utoc_entry_count": 1464,
+    "utoc_block_count": 1701,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6fda4c0929e71a09"
+  },
+  {
+    "name": "pakchunk46-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk46-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk46-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk46-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2706,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 53977888,
+    "utoc_size": 162149,
+    "utoc_version": 8,
+    "utoc_entry_count": 1477,
+    "utoc_block_count": 3019,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x62e73de3cade72a3"
+  },
+  {
+    "name": "pakchunk47-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk47-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk47-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk47-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2591,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 104794400,
+    "utoc_size": 383188,
+    "utoc_version": 8,
+    "utoc_entry_count": 4125,
+    "utoc_block_count": 7098,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x63a5a37af6f5dc53"
+  },
+  {
+    "name": "pakchunk48-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 91047392,
+    "utoc_size": 333279,
+    "utoc_version": 8,
+    "utoc_entry_count": 3519,
+    "utoc_block_count": 6421,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x50329c6082ceaed2"
+  },
+  {
+    "name": "pakchunk48_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk48-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk48-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk48-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2575,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 2341968,
+    "utoc_size": 14860,
+    "utoc_version": 8,
+    "utoc_entry_count": 208,
+    "utoc_block_count": 218,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3808f3ec52ee7f0e"
+  },
+  {
+    "name": "pakchunk49-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 91190832,
+    "utoc_size": 316844,
+    "utoc_version": 8,
+    "utoc_entry_count": 3609,
+    "utoc_block_count": 6661,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe37e6302f3b93709"
+  },
+  {
+    "name": "pakchunk49_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk49-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk49-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk49-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2662,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 27572928,
+    "utoc_size": 101058,
+    "utoc_version": 8,
+    "utoc_entry_count": 1020,
+    "utoc_block_count": 1965,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x33e8a78c884a4df1"
+  },
+  {
+    "name": "pakchunk50-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 83532160,
+    "utoc_size": 313803,
+    "utoc_version": 8,
+    "utoc_entry_count": 3467,
+    "utoc_block_count": 6440,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5e08167dd08238d"
+  },
+  {
+    "name": "pakchunk50_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk50-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk50-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk50-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2523,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 19693088,
+    "utoc_size": 91963,
+    "utoc_version": 8,
+    "utoc_entry_count": 969,
+    "utoc_block_count": 1562,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf5a231f26f75b078"
+  },
+  {
+    "name": "pakchunk51-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 79882992,
+    "utoc_size": 307097,
+    "utoc_version": 8,
+    "utoc_entry_count": 3449,
+    "utoc_block_count": 6210,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x90cc95e312ee11a0"
+  },
+  {
+    "name": "pakchunk51_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk51-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk51-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk51-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2601,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 21692592,
+    "utoc_size": 72496,
+    "utoc_version": 8,
+    "utoc_entry_count": 743,
+    "utoc_block_count": 1473,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf58f77d53254295e"
+  },
+  {
+    "name": "pakchunk52-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 85523712,
+    "utoc_size": 303734,
+    "utoc_version": 8,
+    "utoc_entry_count": 3382,
+    "utoc_block_count": 6444,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xc831e0c65ea0f1b0"
+  },
+  {
+    "name": "pakchunk52_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk52-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk52-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk52-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2518,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 20960832,
+    "utoc_size": 113818,
+    "utoc_version": 8,
+    "utoc_entry_count": 1167,
+    "utoc_block_count": 1917,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9933e0e84ebc93eb"
+  },
+  {
+    "name": "pakchunk53-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 84762096,
+    "utoc_size": 303004,
+    "utoc_version": 8,
+    "utoc_entry_count": 3339,
+    "utoc_block_count": 6344,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf93df19d8c9ff61c"
+  },
+  {
+    "name": "pakchunk53_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk53-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk53-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk53-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2541,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 16824832,
+    "utoc_size": 77894,
+    "utoc_version": 8,
+    "utoc_entry_count": 831,
+    "utoc_block_count": 1330,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x4085995d79387e93"
+  },
+  {
+    "name": "pakchunk54-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 81938064,
+    "utoc_size": 305163,
+    "utoc_version": 8,
+    "utoc_entry_count": 3357,
+    "utoc_block_count": 6296,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3163a55ec892506a"
+  },
+  {
+    "name": "pakchunk54_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk54-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk54-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk54-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2584,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 19987840,
+    "utoc_size": 85695,
+    "utoc_version": 8,
+    "utoc_entry_count": 913,
+    "utoc_block_count": 1403,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfbae71b88852f3fe"
+  },
+  {
+    "name": "pakchunk55-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 85242592,
+    "utoc_size": 313571,
+    "utoc_version": 8,
+    "utoc_entry_count": 3544,
+    "utoc_block_count": 6493,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x23139b99b2d938f0"
+  },
+  {
+    "name": "pakchunk55_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk55-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk55-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk55-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2599,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 29136096,
+    "utoc_size": 102393,
+    "utoc_version": 8,
+    "utoc_entry_count": 1035,
+    "utoc_block_count": 2017,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3406ecd57bdcb5b9"
+  },
+  {
+    "name": "pakchunk56-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 84606288,
+    "utoc_size": 323650,
+    "utoc_version": 8,
+    "utoc_entry_count": 3688,
+    "utoc_block_count": 6656,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x20c17dde086c52e"
+  },
+  {
+    "name": "pakchunk56_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk56-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk56-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk56-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2541,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 31075600,
+    "utoc_size": 125579,
+    "utoc_version": 8,
+    "utoc_entry_count": 1307,
+    "utoc_block_count": 2318,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6bb9b834d26c23d5"
+  },
+  {
+    "name": "pakchunk57-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 78032544,
+    "utoc_size": 285071,
+    "utoc_version": 8,
+    "utoc_entry_count": 3117,
+    "utoc_block_count": 5812,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3b882e5ed89dfaff"
+  },
+  {
+    "name": "pakchunk57_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk57-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk57-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk57-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2499,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 12660128,
+    "utoc_size": 62170,
+    "utoc_version": 8,
+    "utoc_entry_count": 681,
+    "utoc_block_count": 1000,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xc9af810f983de3f4"
+  },
+  {
+    "name": "pakchunk58-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 77189088,
+    "utoc_size": 303294,
+    "utoc_version": 8,
+    "utoc_entry_count": 3366,
+    "utoc_block_count": 6091,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x69ab2ef2a362b35e"
+  },
+  {
+    "name": "pakchunk58_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk58-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk58-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk58-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2585,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 11848432,
+    "utoc_size": 47214,
+    "utoc_version": 8,
+    "utoc_entry_count": 513,
+    "utoc_block_count": 889,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1553a8647be3efc4"
+  },
+  {
+    "name": "pakchunk59-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 78969088,
+    "utoc_size": 296185,
+    "utoc_version": 8,
+    "utoc_entry_count": 3282,
+    "utoc_block_count": 5914,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x128c16986d4ac748"
+  },
+  {
+    "name": "pakchunk59_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk59-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk59-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk59-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2599,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 10307888,
+    "utoc_size": 48402,
+    "utoc_version": 8,
+    "utoc_entry_count": 537,
+    "utoc_block_count": 890,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd6bc01aabe701127"
+  },
+  {
+    "name": "pakchunk60-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 83780160,
+    "utoc_size": 320697,
+    "utoc_version": 8,
+    "utoc_entry_count": 3558,
+    "utoc_block_count": 6242,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x81e03e80ffda8fa1"
+  },
+  {
+    "name": "pakchunk60_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk60-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk60-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk60-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2607,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8534128,
+    "utoc_size": 45880,
+    "utoc_version": 8,
+    "utoc_entry_count": 522,
+    "utoc_block_count": 757,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x11b6bd52f9118651"
+  },
+  {
+    "name": "pakchunk61-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 79036112,
+    "utoc_size": 334754,
+    "utoc_version": 8,
+    "utoc_entry_count": 3709,
+    "utoc_block_count": 6412,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x775215afefb7b626"
+  },
+  {
+    "name": "pakchunk61_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk61-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk61-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk61-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2610,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5368032,
+    "utoc_size": 29369,
+    "utoc_version": 8,
+    "utoc_entry_count": 369,
+    "utoc_block_count": 454,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x82765df1a904304a"
+  },
+  {
+    "name": "pakchunk62-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 77413920,
+    "utoc_size": 317700,
+    "utoc_version": 8,
+    "utoc_entry_count": 3649,
+    "utoc_block_count": 6227,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x38281c6df848a5fd"
+  },
+  {
+    "name": "pakchunk62_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk62-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk62-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk62-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2644,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 14973776,
+    "utoc_size": 67006,
+    "utoc_version": 8,
+    "utoc_entry_count": 730,
+    "utoc_block_count": 1143,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x840085888931d6b5"
+  },
+  {
+    "name": "pakchunk63-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk63-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk63-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk63-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2480,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 18244480,
+    "utoc_size": 70989,
+    "utoc_version": 8,
+    "utoc_entry_count": 768,
+    "utoc_block_count": 1297,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x77bbd30c108df8e2"
+  },
+  {
+    "name": "pakchunk64-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk64-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk64-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk64-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2345,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 25173776,
+    "utoc_size": 93054,
+    "utoc_version": 8,
+    "utoc_entry_count": 827,
+    "utoc_block_count": 1983,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1fdd43bb9de5868c"
+  },
+  {
+    "name": "pakchunk65-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 44309744,
+    "utoc_size": 569692,
+    "utoc_version": 8,
+    "utoc_entry_count": 5010,
+    "utoc_block_count": 7933,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1acfbcf199f875aa"
+  },
+  {
+    "name": "pakchunk65_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk65-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk65-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk65-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2676,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 11829152,
+    "utoc_size": 62854,
+    "utoc_version": 8,
+    "utoc_entry_count": 434,
+    "utoc_block_count": 2066,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x320512896bcd168e"
+  },
+  {
+    "name": "pakchunk66-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 64461984,
+    "utoc_size": 192887,
+    "utoc_version": 8,
+    "utoc_entry_count": 1399,
+    "utoc_block_count": 5605,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd99606a0a07deb90"
+  },
+  {
+    "name": "pakchunk66_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk66-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk66-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk66-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2566,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 2331856,
+    "utoc_size": 7720,
+    "utoc_version": 8,
+    "utoc_entry_count": 59,
+    "utoc_block_count": 271,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x73031a525b5a975"
+  },
+  {
+    "name": "pakchunk67-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk67-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk67-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk67-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2650,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 45876368,
+    "utoc_size": 184627,
+    "utoc_version": 8,
+    "utoc_entry_count": 1416,
+    "utoc_block_count": 5026,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xccfd7e13f0d592e7"
+  },
+  {
+    "name": "pakchunk68-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 44797936,
+    "utoc_size": 173998,
+    "utoc_version": 8,
+    "utoc_entry_count": 1194,
+    "utoc_block_count": 5351,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf7512e8f6b6533c0"
+  },
+  {
+    "name": "pakchunk68_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk68-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk68-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk68-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2682,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 51247136,
+    "utoc_size": 39610,
+    "utoc_version": 8,
+    "utoc_entry_count": 179,
+    "utoc_block_count": 2014,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x85a0635b1e3e2553"
+  },
+  {
+    "name": "pakchunk69-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 58048960,
+    "utoc_size": 192367,
+    "utoc_version": 8,
+    "utoc_entry_count": 1370,
+    "utoc_block_count": 5565,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x353c193d31d4c51a"
+  },
+  {
+    "name": "pakchunk69_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk69-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk69-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk69-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3768,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 11759168,
+    "utoc_size": 24970,
+    "utoc_version": 8,
+    "utoc_entry_count": 131,
+    "utoc_block_count": 1161,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x72e3d46e6f83d52b"
+  },
+  {
+    "name": "pakchunk70-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk70-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk70-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk70-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3219,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 57823536,
+    "utoc_size": 149982,
+    "utoc_version": 8,
+    "utoc_entry_count": 1041,
+    "utoc_block_count": 4780,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbbefcb1a0739abe4"
+  },
+  {
+    "name": "pakchunk71-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk71-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk71-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk71-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2666,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 51642592,
+    "utoc_size": 153318,
+    "utoc_version": 8,
+    "utoc_entry_count": 1164,
+    "utoc_block_count": 4176,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf49a499687425f57"
+  },
+  {
+    "name": "pakchunk72-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk72-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk72-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk72-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2338,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 6837712,
+    "utoc_size": 51876,
+    "utoc_version": 8,
+    "utoc_entry_count": 465,
+    "utoc_block_count": 618,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa5dc9e63993575ac"
+  },
+  {
+    "name": "pakchunk73-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk73-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk73-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk73-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1958,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8848544,
+    "utoc_size": 49531,
+    "utoc_version": 8,
+    "utoc_entry_count": 431,
+    "utoc_block_count": 656,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd5ce70b13b1b1744"
+  },
+  {
+    "name": "pakchunk74-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk74-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk74-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk74-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2314,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 6127056,
+    "utoc_size": 49539,
+    "utoc_version": 8,
+    "utoc_entry_count": 440,
+    "utoc_block_count": 582,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x547d1f3e544bfd7d"
+  },
+  {
+    "name": "pakchunk75-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk75-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk75-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk75-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2314,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 7631296,
+    "utoc_size": 49251,
+    "utoc_version": 8,
+    "utoc_entry_count": 427,
+    "utoc_block_count": 660,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x64e3e1539bdf2740"
+  },
+  {
+    "name": "pakchunk76-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk76-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk76-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk76-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1958,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8807920,
+    "utoc_size": 48313,
+    "utoc_version": 8,
+    "utoc_entry_count": 422,
+    "utoc_block_count": 616,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x35970b838c8b8e7d"
+  },
+  {
+    "name": "pakchunk77-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk77-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk77-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk77-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2314,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 16684576,
+    "utoc_size": 64840,
+    "utoc_version": 8,
+    "utoc_entry_count": 557,
+    "utoc_block_count": 1188,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xc8a31884b87a9368"
+  },
+  {
+    "name": "pakchunk78-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk78-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk78-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk78-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2406,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 3763152,
+    "utoc_size": 64726,
+    "utoc_version": 8,
+    "utoc_entry_count": 641,
+    "utoc_block_count": 692,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf7ea2fe8c61bf324"
+  },
+  {
+    "name": "pakchunk79-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk79-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk79-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk79-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3628,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 60844624,
+    "utoc_size": 170374,
+    "utoc_version": 8,
+    "utoc_entry_count": 1234,
+    "utoc_block_count": 5229,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x68d57512211569ef"
+  },
+  {
+    "name": "pakchunk80-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk80-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk80-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk80-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2446,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 16190048,
+    "utoc_size": 73415,
+    "utoc_version": 8,
+    "utoc_entry_count": 677,
+    "utoc_block_count": 1205,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x646c31b2eba9bb45"
+  },
+  {
+    "name": "pakchunk81-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk81-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk81-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk81-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2506,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 61001200,
+    "utoc_size": 129868,
+    "utoc_version": 8,
+    "utoc_entry_count": 961,
+    "utoc_block_count": 3752,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3a58466ef5452ee3"
+  },
+  {
+    "name": "pakchunk82-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk82-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk82-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk82-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1386,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 63389568,
+    "utoc_size": 130485,
+    "utoc_version": 8,
+    "utoc_entry_count": 1000,
+    "utoc_block_count": 3415,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd93af838fc918710"
+  },
+  {
+    "name": "pakchunk83-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk83-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk83-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk83-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1362,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 80966976,
+    "utoc_size": 142708,
+    "utoc_version": 8,
+    "utoc_entry_count": 1065,
+    "utoc_block_count": 4068,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1bac1887e7bca851"
+  },
+  {
+    "name": "pakchunk84-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk84-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk84-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk84-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2482,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 48314304,
+    "utoc_size": 117443,
+    "utoc_version": 8,
+    "utoc_entry_count": 869,
+    "utoc_block_count": 3372,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5d88c84871c71927"
+  },
+  {
+    "name": "pakchunk85-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk85-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk85-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk85-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3768,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 60681344,
+    "utoc_size": 132879,
+    "utoc_version": 8,
+    "utoc_entry_count": 935,
+    "utoc_block_count": 4274,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6d27ea6e139147ee"
+  },
+  {
+    "name": "pakchunk86-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 69297392,
+    "utoc_size": 292575,
+    "utoc_version": 8,
+    "utoc_entry_count": 2333,
+    "utoc_block_count": 6504,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7f6e84d11c6ad7e0"
+  },
+  {
+    "name": "pakchunk86_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk86-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk86-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk86-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2386,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 17658848,
+    "utoc_size": 21899,
+    "utoc_version": 8,
+    "utoc_entry_count": 105,
+    "utoc_block_count": 1023,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xdf9914ac007be349"
+  },
+  {
+    "name": "pakchunk87-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk87-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk87-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk87-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2314,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 60025600,
+    "utoc_size": 126282,
+    "utoc_version": 8,
+    "utoc_entry_count": 902,
+    "utoc_block_count": 3733,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x4ab9b6fece52c712"
+  },
+  {
+    "name": "pakchunk88-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk88-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk88-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk88-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2314,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 15727232,
+    "utoc_size": 73492,
+    "utoc_version": 8,
+    "utoc_entry_count": 670,
+    "utoc_block_count": 1207,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5e782432504e31df"
+  },
+  {
+    "name": "pakchunk89-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk89-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk89-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk89-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3624,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 35096656,
+    "utoc_size": 95712,
+    "utoc_version": 8,
+    "utoc_entry_count": 737,
+    "utoc_block_count": 2455,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5c6d135f0304ec56"
+  },
+  {
+    "name": "pakchunk90-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk90-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk90-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk90-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2562,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 9349392,
+    "utoc_size": 69467,
+    "utoc_version": 8,
+    "utoc_entry_count": 601,
+    "utoc_block_count": 1142,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x28744f26d3932996"
+  },
+  {
+    "name": "pakchunk91-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk91-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk91-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk91-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3240,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5095024,
+    "utoc_size": 62678,
+    "utoc_version": 8,
+    "utoc_entry_count": 589,
+    "utoc_block_count": 811,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd4b58fa7940c8279"
+  },
+  {
+    "name": "pakchunk92-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk92-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk92-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk92-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2704,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 4718464,
+    "utoc_size": 64494,
+    "utoc_version": 8,
+    "utoc_entry_count": 605,
+    "utoc_block_count": 750,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2990919af0b18c3a"
+  },
+  {
+    "name": "pakchunk93-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk93-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk93-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk93-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3236,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5391904,
+    "utoc_size": 70509,
+    "utoc_version": 8,
+    "utoc_entry_count": 670,
+    "utoc_block_count": 833,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x549495f713f7ffec"
+  },
+  {
+    "name": "pakchunk94-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk94-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk94-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk94-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2706,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8310544,
+    "utoc_size": 68823,
+    "utoc_version": 8,
+    "utoc_entry_count": 597,
+    "utoc_block_count": 1110,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9a54e2a64b429296"
+  },
+  {
+    "name": "pakchunk95-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk95-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk95-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk95-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2622,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 9933696,
+    "utoc_size": 69761,
+    "utoc_version": 8,
+    "utoc_entry_count": 602,
+    "utoc_block_count": 1219,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa3d29f81bfefd697"
+  },
+  {
+    "name": "pakchunk96-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk96-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk96-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk96-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3764,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 43266176,
+    "utoc_size": 79905,
+    "utoc_version": 8,
+    "utoc_entry_count": 594,
+    "utoc_block_count": 2133,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5b0dd52c7721d59a"
+  },
+  {
+    "name": "pakchunk97-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk97-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk97-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk97-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3688,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 80167376,
+    "utoc_size": 117558,
+    "utoc_version": 8,
+    "utoc_entry_count": 742,
+    "utoc_block_count": 4472,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe1185099a7312814"
+  },
+  {
+    "name": "pakchunk98-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk98-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk98-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk98-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3688,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 44354944,
+    "utoc_size": 77777,
+    "utoc_version": 8,
+    "utoc_entry_count": 578,
+    "utoc_block_count": 2173,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6db63540fcd5f596"
+  },
+  {
+    "name": "pakchunk99-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk99-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk99-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk99-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3223,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8061040,
+    "utoc_size": 67675,
+    "utoc_version": 8,
+    "utoc_entry_count": 614,
+    "utoc_block_count": 1037,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x72c9eab8fa998ff5"
+  },
+  {
+    "name": "pakchunk100-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk100-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk100-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk100-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3607,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5279600,
+    "utoc_size": 59024,
+    "utoc_version": 8,
+    "utoc_entry_count": 538,
+    "utoc_block_count": 768,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xcda0349c817c1cb0"
+  },
+  {
+    "name": "pakchunk101-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk101-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk101-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk101-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3679,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 21600672,
+    "utoc_size": 146401,
+    "utoc_version": 8,
+    "utoc_entry_count": 1177,
+    "utoc_block_count": 3668,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xefe1f9af370bca7c"
+  },
+  {
+    "name": "pakchunk102-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk102-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk102-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk102-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2629,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 49780240,
+    "utoc_size": 133597,
+    "utoc_version": 8,
+    "utoc_entry_count": 927,
+    "utoc_block_count": 4340,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x84a93840ab389dcf"
+  },
+  {
+    "name": "pakchunk103-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk103-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk103-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk103-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2605,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 21257168,
+    "utoc_size": 109848,
+    "utoc_version": 8,
+    "utoc_entry_count": 906,
+    "utoc_block_count": 2437,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6ce536185d35db9d"
+  },
+  {
+    "name": "pakchunk104-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk104-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk104-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk104-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2665,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 20542160,
+    "utoc_size": 144168,
+    "utoc_version": 8,
+    "utoc_entry_count": 1203,
+    "utoc_block_count": 2999,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6f435f8befe50012"
+  },
+  {
+    "name": "pakchunk105-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk105-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk105-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk105-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3759,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 23851904,
+    "utoc_size": 142718,
+    "utoc_version": 8,
+    "utoc_entry_count": 1206,
+    "utoc_block_count": 3051,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfbae1070fcfbd178"
+  },
+  {
+    "name": "pakchunk106-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 63535792,
+    "utoc_size": 175013,
+    "utoc_version": 8,
+    "utoc_entry_count": 1216,
+    "utoc_block_count": 5376,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xdc0e31e3ba048ca2"
+  },
+  {
+    "name": "pakchunk106_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk106-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk106-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk106-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3767,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 23272000,
+    "utoc_size": 31164,
+    "utoc_version": 8,
+    "utoc_entry_count": 165,
+    "utoc_block_count": 1430,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x99557522eede528a"
+  },
+  {
+    "name": "pakchunk107-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 81619536,
+    "utoc_size": 170765,
+    "utoc_version": 8,
+    "utoc_entry_count": 1148,
+    "utoc_block_count": 5433,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbefd47dd39c4df94"
+  },
+  {
+    "name": "pakchunk107_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk107-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk107-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk107-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3671,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 15555968,
+    "utoc_size": 24941,
+    "utoc_version": 8,
+    "utoc_entry_count": 152,
+    "utoc_block_count": 976,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1ad0dcc00835da06"
+  },
+  {
+    "name": "pakchunk108-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk108-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk108-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk108-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3699,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 70530000,
+    "utoc_size": 142203,
+    "utoc_version": 8,
+    "utoc_entry_count": 980,
+    "utoc_block_count": 4562,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa27f908597ae1f0e"
+  },
+  {
+    "name": "pakchunk109-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 90357104,
+    "utoc_size": 141731,
+    "utoc_version": 8,
+    "utoc_entry_count": 883,
+    "utoc_block_count": 5196,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x35d5943f692b7c61"
+  },
+  {
+    "name": "pakchunk109_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk109-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk109-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk109-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2341,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 1856928,
+    "utoc_size": 3556,
+    "utoc_version": 8,
+    "utoc_entry_count": 29,
+    "utoc_block_count": 111,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xadae280daad82e05"
+  },
+  {
+    "name": "pakchunk110-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 82688704,
+    "utoc_size": 164618,
+    "utoc_version": 8,
+    "utoc_entry_count": 1096,
+    "utoc_block_count": 5418,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6b27edd81ea295f2"
+  },
+  {
+    "name": "pakchunk110_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk110-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk110-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk110-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3723,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 10389440,
+    "utoc_size": 14644,
+    "utoc_version": 8,
+    "utoc_entry_count": 83,
+    "utoc_block_count": 672,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x638da9d34d7083ac"
+  },
+  {
+    "name": "pakchunk111-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk111-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk111-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk111-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2669,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 93011248,
+    "utoc_size": 153636,
+    "utoc_version": 8,
+    "utoc_entry_count": 1033,
+    "utoc_block_count": 5217,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xef2896f5a2f7f8a4"
+  },
+  {
+    "name": "pakchunk112-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 42534384,
+    "utoc_size": 83916,
+    "utoc_version": 8,
+    "utoc_entry_count": 571,
+    "utoc_block_count": 2574,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf3bdef6c855a0af1"
+  },
+  {
+    "name": "pakchunk112_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk112-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk112-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk112-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1341,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 17311344,
+    "utoc_size": 21057,
+    "utoc_version": 8,
+    "utoc_entry_count": 79,
+    "utoc_block_count": 1126,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x46bd8ff30e03bbd4"
+  },
+  {
+    "name": "pakchunk113-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 63405136,
+    "utoc_size": 160801,
+    "utoc_version": 8,
+    "utoc_entry_count": 1105,
+    "utoc_block_count": 4943,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x19e387971f78d344"
+  },
+  {
+    "name": "pakchunk113_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk113-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk113-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk113-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2533,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 1008560,
+    "utoc_size": 4248,
+    "utoc_version": 8,
+    "utoc_entry_count": 43,
+    "utoc_block_count": 104,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x94ea977ab1a9c674"
+  },
+  {
+    "name": "pakchunk114-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 64990496,
+    "utoc_size": 212507,
+    "utoc_version": 8,
+    "utoc_entry_count": 1573,
+    "utoc_block_count": 5769,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x84ee4f6eab66e787"
+  },
+  {
+    "name": "pakchunk114_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk114-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk114-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk114-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2413,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 6007200,
+    "utoc_size": 10283,
+    "utoc_version": 8,
+    "utoc_entry_count": 65,
+    "utoc_block_count": 393,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6ba669f3eb320c20"
+  },
+  {
+    "name": "pakchunk115-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 63679232,
+    "utoc_size": 230053,
+    "utoc_version": 8,
+    "utoc_entry_count": 1777,
+    "utoc_block_count": 5847,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbed7eec4494e9512"
+  },
+  {
+    "name": "pakchunk115_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk115-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk115-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk115-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2365,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 13504064,
+    "utoc_size": 22084,
+    "utoc_version": 8,
+    "utoc_entry_count": 123,
+    "utoc_block_count": 870,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6b0f64748fbd2d0b"
+  },
+  {
+    "name": "pakchunk116-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 51487328,
+    "utoc_size": 297033,
+    "utoc_version": 8,
+    "utoc_entry_count": 2428,
+    "utoc_block_count": 6288,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xef2aa186c0becda1"
+  },
+  {
+    "name": "pakchunk116_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk116-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk116-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk116-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2353,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 39544464,
+    "utoc_size": 53564,
+    "utoc_version": 8,
+    "utoc_entry_count": 188,
+    "utoc_block_count": 2955,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x68df69c3dba3369a"
+  },
+  {
+    "name": "pakchunk117-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 68386160,
+    "utoc_size": 160739,
+    "utoc_version": 8,
+    "utoc_entry_count": 1053,
+    "utoc_block_count": 5366,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9abdc9d0c7c07abd"
+  },
+  {
+    "name": "pakchunk117_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk117-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk117-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk117-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3787,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 20041728,
+    "utoc_size": 20318,
+    "utoc_version": 8,
+    "utoc_entry_count": 118,
+    "utoc_block_count": 888,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2ac55f182a6bf876"
+  },
+  {
+    "name": "pakchunk118-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 81163920,
+    "utoc_size": 161150,
+    "utoc_version": 8,
+    "utoc_entry_count": 1064,
+    "utoc_block_count": 5284,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xec7a3c0de78b6bb5"
+  },
+  {
+    "name": "pakchunk118_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk118-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk118-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk118-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2329,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 26785312,
+    "utoc_size": 26475,
+    "utoc_version": 8,
+    "utoc_entry_count": 122,
+    "utoc_block_count": 1219,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf4393efe59b1937a"
+  },
+  {
+    "name": "pakchunk119-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 69247040,
+    "utoc_size": 181273,
+    "utoc_version": 8,
+    "utoc_entry_count": 1270,
+    "utoc_block_count": 5457,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6c24db586fa92e55"
+  },
+  {
+    "name": "pakchunk119_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk119-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk119-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk119-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2329,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 40301808,
+    "utoc_size": 49380,
+    "utoc_version": 8,
+    "utoc_entry_count": 188,
+    "utoc_block_count": 2602,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6c3c0fb344fbb4d7"
+  },
+  {
+    "name": "pakchunk120-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 86800544,
+    "utoc_size": 161196,
+    "utoc_version": 8,
+    "utoc_entry_count": 1067,
+    "utoc_block_count": 5353,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbcced51e259b6887"
+  },
+  {
+    "name": "pakchunk120_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk120-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk120-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk120-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2473,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 51190736,
+    "utoc_size": 37293,
+    "utoc_version": 8,
+    "utoc_entry_count": 152,
+    "utoc_block_count": 1955,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x19ec06a58d2c3495"
+  },
+  {
+    "name": "pakchunk121-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 86179344,
+    "utoc_size": 157760,
+    "utoc_version": 8,
+    "utoc_entry_count": 1043,
+    "utoc_block_count": 5335,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6849437b0fdc57ce"
+  },
+  {
+    "name": "pakchunk121_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk121-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk121-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk121-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2317,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5056128,
+    "utoc_size": 8450,
+    "utoc_version": 8,
+    "utoc_entry_count": 55,
+    "utoc_block_count": 309,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd2da25df07f11bbe"
+  },
+  {
+    "name": "pakchunk122-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk122-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk122-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk122-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2317,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 62864560,
+    "utoc_size": 145800,
+    "utoc_version": 8,
+    "utoc_entry_count": 1018,
+    "utoc_block_count": 4624,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x686d2da363bd6b99"
+  },
+  {
+    "name": "pakchunk123-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 71265264,
+    "utoc_size": 152768,
+    "utoc_version": 8,
+    "utoc_entry_count": 993,
+    "utoc_block_count": 5280,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9b64bb4763a34f1c"
+  },
+  {
+    "name": "pakchunk123_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk123-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk123-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk123-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2509,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 4740464,
+    "utoc_size": 8509,
+    "utoc_version": 8,
+    "utoc_entry_count": 57,
+    "utoc_block_count": 338,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x1355f9a0ddb25b18"
+  },
+  {
+    "name": "pakchunk124-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk124-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk124-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk124-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3699,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 58482320,
+    "utoc_size": 122729,
+    "utoc_version": 8,
+    "utoc_entry_count": 827,
+    "utoc_block_count": 4157,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x4a770d195e36cfec"
+  },
+  {
+    "name": "pakchunk125-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 52902384,
+    "utoc_size": 221694,
+    "utoc_version": 8,
+    "utoc_entry_count": 1727,
+    "utoc_block_count": 5736,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x972f84dc6bc43daa"
+  },
+  {
+    "name": "pakchunk125_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk125-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk125-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk125-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2557,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 44488496,
+    "utoc_size": 56288,
+    "utoc_version": 8,
+    "utoc_entry_count": 197,
+    "utoc_block_count": 3223,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xc34ab600bd485eb"
+  },
+  {
+    "name": "pakchunk126-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 64837872,
+    "utoc_size": 161795,
+    "utoc_version": 8,
+    "utoc_entry_count": 1101,
+    "utoc_block_count": 5326,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf2b8d6f320666d1b"
+  },
+  {
+    "name": "pakchunk126_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk126-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk126-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk126-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2341,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 771520,
+    "utoc_size": 3598,
+    "utoc_version": 8,
+    "utoc_entry_count": 29,
+    "utoc_block_count": 115,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xde8ba71e590bb3ad"
+  },
+  {
+    "name": "pakchunk127-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 80039744,
+    "utoc_size": 156051,
+    "utoc_version": 8,
+    "utoc_entry_count": 998,
+    "utoc_block_count": 5268,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5ee195611ebc6b11"
+  },
+  {
+    "name": "pakchunk127_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk127-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk127-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk127-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2501,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 61243760,
+    "utoc_size": 55097,
+    "utoc_version": 8,
+    "utoc_entry_count": 192,
+    "utoc_block_count": 3073,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x98d46f7658b103e9"
+  },
+  {
+    "name": "pakchunk128-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 77081936,
+    "utoc_size": 165374,
+    "utoc_version": 8,
+    "utoc_entry_count": 1109,
+    "utoc_block_count": 5383,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5d2b8aff7c761b9a"
+  },
+  {
+    "name": "pakchunk128_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk128-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk128-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk128-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3743,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 31737648,
+    "utoc_size": 42198,
+    "utoc_version": 8,
+    "utoc_entry_count": 189,
+    "utoc_block_count": 2109,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfd5260936105bb3"
+  },
+  {
+    "name": "pakchunk129-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 57646032,
+    "utoc_size": 165412,
+    "utoc_version": 8,
+    "utoc_entry_count": 1125,
+    "utoc_block_count": 5315,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe71e46ddd7217cf8"
+  },
+  {
+    "name": "pakchunk129_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk129-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk129-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk129-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2329,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 13451920,
+    "utoc_size": 22223,
+    "utoc_version": 8,
+    "utoc_entry_count": 106,
+    "utoc_block_count": 1025,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x956ba524061e0afb"
+  },
+  {
+    "name": "pakchunk130-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk130-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk130-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk130-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2329,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 44819600,
+    "utoc_size": 128321,
+    "utoc_version": 8,
+    "utoc_entry_count": 929,
+    "utoc_block_count": 3797,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbe9c32aefe62a510"
+  },
+  {
+    "name": "pakchunk131-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 85718928,
+    "utoc_size": 145657,
+    "utoc_version": 8,
+    "utoc_entry_count": 906,
+    "utoc_block_count": 5191,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd0631ba9d2bd8ef4"
+  },
+  {
+    "name": "pakchunk131_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk131-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk131-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk131-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3771,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 7432032,
+    "utoc_size": 12480,
+    "utoc_version": 8,
+    "utoc_entry_count": 81,
+    "utoc_block_count": 542,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfac5ca8fd934c895"
+  },
+  {
+    "name": "pakchunk132-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 92500496,
+    "utoc_size": 80624,
+    "utoc_version": 8,
+    "utoc_entry_count": 265,
+    "utoc_block_count": 4741,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfe89787428c1ed73"
+  },
+  {
+    "name": "pakchunk132_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk132-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk132-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk132-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 1961,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 44186384,
+    "utoc_size": 79964,
+    "utoc_version": 8,
+    "utoc_entry_count": 511,
+    "utoc_block_count": 2921,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x163c63128f143d3b"
+  },
+  {
+    "name": "pakchunk133-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk133-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk133-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk133-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2648,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 64262192,
+    "utoc_size": 128047,
+    "utoc_version": 8,
+    "utoc_entry_count": 881,
+    "utoc_block_count": 4194,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xb04dcf8279a9273a"
+  },
+  {
+    "name": "pakchunk134-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 73093984,
+    "utoc_size": 137822,
+    "utoc_version": 8,
+    "utoc_entry_count": 815,
+    "utoc_block_count": 5091,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xee025b4a38269edd"
+  },
+  {
+    "name": "pakchunk134_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk134-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk134-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk134-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3747,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 46642032,
+    "utoc_size": 34741,
+    "utoc_version": 8,
+    "utoc_entry_count": 148,
+    "utoc_block_count": 1820,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x81aba261183a1585"
+  },
+  {
+    "name": "pakchunk135-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk135-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk135-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk135-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2629,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 51346544,
+    "utoc_size": 121959,
+    "utoc_version": 8,
+    "utoc_entry_count": 822,
+    "utoc_block_count": 3985,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7cbd2081f8a3c208"
+  },
+  {
+    "name": "pakchunk136-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk136-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk136-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk136-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3723,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 58481440,
+    "utoc_size": 141745,
+    "utoc_version": 8,
+    "utoc_entry_count": 1045,
+    "utoc_block_count": 4519,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x6772f9e8bae7a1f1"
+  },
+  {
+    "name": "pakchunk137-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 77101616,
+    "utoc_size": 136816,
+    "utoc_version": 8,
+    "utoc_entry_count": 833,
+    "utoc_block_count": 5132,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xca59832d37fb417e"
+  },
+  {
+    "name": "pakchunk137_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk137-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk137-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk137-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3771,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 5262512,
+    "utoc_size": 12849,
+    "utoc_version": 8,
+    "utoc_entry_count": 85,
+    "utoc_block_count": 553,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x3d65c907d7821bbd"
+  },
+  {
+    "name": "pakchunk138-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 50106944,
+    "utoc_size": 147574,
+    "utoc_version": 8,
+    "utoc_entry_count": 963,
+    "utoc_block_count": 5199,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5c487a1eef5a2db9"
+  },
+  {
+    "name": "pakchunk138_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk138-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk138-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk138-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2557,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 1434224,
+    "utoc_size": 4360,
+    "utoc_version": 8,
+    "utoc_entry_count": 43,
+    "utoc_block_count": 123,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x9f51d5a0734e6e8e"
+  },
+  {
+    "name": "pakchunk139-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 53562560,
+    "utoc_size": 175754,
+    "utoc_version": 8,
+    "utoc_entry_count": 1223,
+    "utoc_block_count": 5509,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xb36b32e97d755954"
+  },
+  {
+    "name": "pakchunk139_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk139-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk139-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk139-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2353,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 26447872,
+    "utoc_size": 28396,
+    "utoc_version": 8,
+    "utoc_entry_count": 118,
+    "utoc_block_count": 1453,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x4e8bfba184b3ceb3"
+  },
+  {
+    "name": "pakchunk140-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 55971424,
+    "utoc_size": 178155,
+    "utoc_version": 8,
+    "utoc_entry_count": 1257,
+    "utoc_block_count": 5439,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa57240791a8ae1cb"
+  },
+  {
+    "name": "pakchunk140_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk140-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk140-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk140-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2697,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 15594560,
+    "utoc_size": 25386,
+    "utoc_version": 8,
+    "utoc_entry_count": 133,
+    "utoc_block_count": 1173,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x35f3c207ae9c000f"
+  },
+  {
+    "name": "pakchunk141-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 66558944,
+    "utoc_size": 84028,
+    "utoc_version": 8,
+    "utoc_entry_count": 271,
+    "utoc_block_count": 4759,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x90ef45a60065ffbd"
+  },
+  {
+    "name": "pakchunk141_s1-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 110120816,
+    "utoc_size": 109136,
+    "utoc_version": 8,
+    "utoc_entry_count": 512,
+    "utoc_block_count": 4842,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x66481bd10c8dd440"
+  },
+  {
+    "name": "pakchunk141_s2-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk141-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk141-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk141-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2705,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 21540080,
+    "utoc_size": 13948,
+    "utoc_version": 8,
+    "utoc_entry_count": 71,
+    "utoc_block_count": 694,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf87d4dbff2970c1a"
+  },
+  {
+    "name": "pakchunk142-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk142-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk142-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk142-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3228,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 28809936,
+    "utoc_size": 86700,
+    "utoc_version": 8,
+    "utoc_entry_count": 624,
+    "utoc_block_count": 2577,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x24a31f9d33d247aa"
+  },
+  {
+    "name": "pakchunk143-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk143-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk143-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk143-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2461,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 3766352,
+    "utoc_size": 61344,
+    "utoc_version": 8,
+    "utoc_entry_count": 562,
+    "utoc_block_count": 910,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2da424b0b96634bf"
+  },
+  {
+    "name": "pakchunk144-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk144-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk144-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk144-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2697,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8720192,
+    "utoc_size": 76442,
+    "utoc_version": 8,
+    "utoc_entry_count": 631,
+    "utoc_block_count": 1618,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x83d7260c252197ff"
+  },
+  {
+    "name": "pakchunk145-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk145-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk145-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk145-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2605,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8051536,
+    "utoc_size": 66290,
+    "utoc_version": 8,
+    "utoc_entry_count": 578,
+    "utoc_block_count": 1190,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x5a53e54e4c61ec3e"
+  },
+  {
+    "name": "pakchunk146-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk146-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk146-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk146-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2153,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 30340944,
+    "utoc_size": 72405,
+    "utoc_version": 8,
+    "utoc_entry_count": 542,
+    "utoc_block_count": 1904,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2bcc22bc98170541"
+  },
+  {
+    "name": "pakchunk147-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk147-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk147-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk147-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2605,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 17997968,
+    "utoc_size": 94420,
+    "utoc_version": 8,
+    "utoc_entry_count": 720,
+    "utoc_block_count": 2493,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x65d986b828d06cee"
+  },
+  {
+    "name": "pakchunk148-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk148-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk148-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk148-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2509,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 8305968,
+    "utoc_size": 63448,
+    "utoc_version": 8,
+    "utoc_entry_count": 541,
+    "utoc_block_count": 1152,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x73b4cadc874d1084"
+  },
+  {
+    "name": "pakchunk149-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk149-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk149-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk149-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2461,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 40507408,
+    "utoc_size": 105299,
+    "utoc_version": 8,
+    "utoc_entry_count": 736,
+    "utoc_block_count": 3220,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe8e32a6e4672bdcd"
+  },
+  {
+    "name": "pakchunk150-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk150-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk150-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk150-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2153,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 10215216,
+    "utoc_size": 58259,
+    "utoc_version": 8,
+    "utoc_entry_count": 511,
+    "utoc_block_count": 991,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x2cfcc4b3ad055953"
+  },
+  {
+    "name": "pakchunk151-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk151-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk151-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk151-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2605,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 30529456,
+    "utoc_size": 87718,
+    "utoc_version": 8,
+    "utoc_entry_count": 647,
+    "utoc_block_count": 2561,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xff689398b86e16eb"
+  },
+  {
+    "name": "pakchunk152-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk152-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk152-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk152-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2605,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 10717744,
+    "utoc_size": 87751,
+    "utoc_version": 8,
+    "utoc_entry_count": 736,
+    "utoc_block_count": 1858,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x8a20454b05adf574"
+  },
+  {
+    "name": "pakchunk153-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk153-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk153-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk153-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2461,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 47897552,
+    "utoc_size": 101240,
+    "utoc_version": 8,
+    "utoc_entry_count": 632,
+    "utoc_block_count": 3727,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x8777ada91dffe2a"
+  },
+  {
+    "name": "pakchunk154-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk154-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk154-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk154-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2569,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 63673712,
+    "utoc_size": 112133,
+    "utoc_version": 8,
+    "utoc_entry_count": 677,
+    "utoc_block_count": 4402,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x75aae39513a9b6cf"
+  },
+  {
+    "name": "pakchunk155-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk155-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk155-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk155-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2045,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 1883472,
+    "utoc_size": 58487,
+    "utoc_version": 8,
+    "utoc_entry_count": 592,
+    "utoc_block_count": 681,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xa9ad6826f89864e8"
+  },
+  {
+    "name": "pakchunk156-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk156-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk156-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk156-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2474,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 16941392,
+    "utoc_size": 91228,
+    "utoc_version": 8,
+    "utoc_entry_count": 774,
+    "utoc_block_count": 2074,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x589e582fccc1c78a"
+  },
+  {
+    "name": "pakchunk157-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk157-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk157-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk157-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3234,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 29257392,
+    "utoc_size": 122586,
+    "utoc_version": 8,
+    "utoc_entry_count": 959,
+    "utoc_block_count": 3164,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xd1e1aa771edb1ece"
+  },
+  {
+    "name": "pakchunk158-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk158-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk158-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk158-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2629,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 53518880,
+    "utoc_size": 160783,
+    "utoc_version": 8,
+    "utoc_entry_count": 1116,
+    "utoc_block_count": 5181,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x75a2dee2dd8e4418"
+  },
+  {
+    "name": "pakchunk159-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk159-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk159-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk159-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2653,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 51950432,
+    "utoc_size": 147430,
+    "utoc_version": 8,
+    "utoc_entry_count": 1137,
+    "utoc_block_count": 3949,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xcc89b0ffa75c87d7"
+  },
+  {
+    "name": "pakchunk160-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 50848432,
+    "utoc_size": 161637,
+    "utoc_version": 8,
+    "utoc_entry_count": 1085,
+    "utoc_block_count": 5318,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xfe6bbe19a5e51100"
+  },
+  {
+    "name": "pakchunk160_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk160-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk160-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk160-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2617,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 7108224,
+    "utoc_size": 9202,
+    "utoc_version": 8,
+    "utoc_entry_count": 60,
+    "utoc_block_count": 409,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x249d953b17e14b75"
+  },
+  {
+    "name": "pakchunk161-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk161-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk161-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk161-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3723,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 54882928,
+    "utoc_size": 142178,
+    "utoc_version": 8,
+    "utoc_entry_count": 951,
+    "utoc_block_count": 4773,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xcb3786b2cdebad61"
+  },
+  {
+    "name": "pakchunk162-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 60492944,
+    "utoc_size": 178998,
+    "utoc_version": 8,
+    "utoc_entry_count": 1271,
+    "utoc_block_count": 5412,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xf2989ac051ad393"
+  },
+  {
+    "name": "pakchunk162_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk162-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk162-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk162-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2629,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 17648720,
+    "utoc_size": 14837,
+    "utoc_version": 8,
+    "utoc_entry_count": 81,
+    "utoc_block_count": 694,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x95439975ab5fe4b5"
+  },
+  {
+    "name": "pakchunk163-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 55485712,
+    "utoc_size": 166286,
+    "utoc_version": 8,
+    "utoc_entry_count": 1120,
+    "utoc_block_count": 5322,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x938b20fbf9e2e1c1"
+  },
+  {
+    "name": "pakchunk163_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk163-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk163-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk163-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2629,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 9443328,
+    "utoc_size": 14951,
+    "utoc_version": 8,
+    "utoc_entry_count": 81,
+    "utoc_block_count": 712,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x7ee0bd6dc4e379a6"
+  },
+  {
+    "name": "pakchunk164-Windows",
+    "pak_files_sample": [],
+    "pak_size": 339,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "/",
+    "entry_count": 0,
+    "ucas_size": 60087056,
+    "utoc_size": 144875,
+    "utoc_version": 8,
+    "utoc_entry_count": 890,
+    "utoc_block_count": 5108,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0x15e45ddc0d42ab5f"
+  },
+  {
+    "name": "pakchunk164_s1-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk164-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk164-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk164-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 3268,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 58489152,
+    "utoc_size": 46618,
+    "utoc_version": 8,
+    "utoc_entry_count": 194,
+    "utoc_block_count": 2427,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xbef4aa4821b5fcd"
+  },
+  {
+    "name": "pakchunk165-Windows",
+    "pak_files_sample": [
+      "/Animations.json",
+      "/Definitions.json",
+      "/Handlings.json",
+      "/ObjectData.json",
+      "/Placements.json",
+      "/Roads.json",
+      "/VehicleSounds.json",
+      "/Water.json",
+      "Definitions/default.json",
+      "Definitions/peds.json"
+    ],
+    "pak_size": 2077215,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/RawData/",
+    "entry_count": 153,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x1d39ea405f6d3b0b"
+  },
+  {
+    "name": "pakchunk166-Windows",
+    "pak_files_sample": [
+      "assets/case-shadow-mob.png",
+      "assets/error2.svg",
+      "videos/fake.mp4",
+      "videos/helloween/HasslehalloweenCut1.mp4",
+      "videos/helloween/HasslehalloweenCut3.mp4"
+    ],
+    "pak_size": 95004254,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 5,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x82c07d140e3d3d80"
+  },
+  {
+    "name": "pakchunk167-Windows",
+    "pak_files_sample": [
+      "assets/560.png",
+      "videos/helloween/Halloweenintro.mp4",
+      "videos/starting-study/cut.mp4",
+      "videos/starting-study/cut.webm"
+    ],
+    "pak_size": 95009808,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 4,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x9f559b15028ed51f"
+  },
+  {
+    "name": "pakchunk168-Windows",
+    "pak_files_sample": [
+      "assets/1232.png",
+      "sounds/dance_school/29.ogg",
+      "sounds/football/stadium.wav",
+      "videos/helloween/HasslehalloweenCut2.mp4",
+      "videos/helloween/HW2025-amusement.webm",
+      "videos/new-year-2025/mgu.webm"
+    ],
+    "pak_size": 93842308,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 6,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x794eeaa69b4f6cf2"
+  },
+  {
+    "name": "pakchunk169-Windows",
+    "pak_files_sample": [
+      "assets/big_screamer_bat.png",
+      "assets/heart4.svg",
+      "assets/label-shape-right.svg",
+      "assets/label-stroke.svg",
+      "assets/main-background2.png",
+      "assets/TruckScheme.css",
+      "images/map/themes/0/fallback.jpg",
+      "sounds/helloween/2025/amb_music_fight_with_direktor.wav",
+      "sounds/horror/0.ogg",
+      "sounds/new-year-2025/music_salki_1.mp3"
+    ],
+    "pak_size": 93058719,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 14,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x445c3a542b67410f"
+  },
+  {
+    "name": "pakchunk170-Windows",
+    "pak_files_sample": [
+      "assets/availableBackground.png",
+      "assets/background-hidden-ring.png",
+      "assets/background10.png",
+      "assets/background11.png",
+      "assets/background13.png",
+      "assets/background6.png",
+      "assets/background7.png",
+      "assets/bg50.png",
+      "assets/bg51.png",
+      "assets/big_screamer_ghoul.png"
+    ],
+    "pak_size": 81293482,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 29,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x5cbf1c26fb39d74e"
+  },
+  {
+    "name": "pakchunk171-Windows",
+    "pak_files_sample": [
+      "assets/19.jpg",
+      "assets/bg-confirm2.png",
+      "assets/bg-mobile2.png",
+      "assets/bg-vector.svg",
+      "assets/bg_buy.png",
+      "assets/Camera2.css",
+      "assets/choice-company-background.png",
+      "assets/controller.svg",
+      "assets/controller2.svg",
+      "assets/fuel-base-electro.png"
+    ],
+    "pak_size": 86977395,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 42,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x8aec09c20d565bfe"
+  },
+  {
+    "name": "pakchunk172-Windows",
+    "pak_files_sample": [
+      "assets/046.png",
+      "assets/070.png",
+      "assets/179.png",
+      "assets/225.png",
+      "assets/aim-snipe-mobile.png",
+      "assets/aim-snipe.png",
+      "assets/background16.png",
+      "assets/bg-confirm.png",
+      "assets/bg-confirm_mobile.png",
+      "assets/bg-confirm_mobile2.png"
+    ],
+    "pak_size": 90317411,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 83,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xe8b20ee961732213"
+  },
+  {
+    "name": "pakchunk173-Windows",
+    "pak_files_sample": [
+      "assets/112.jpg",
+      "assets/118.png",
+      "assets/123.jpg",
+      "assets/133.jpg",
+      "assets/1338.png",
+      "assets/142.jpg",
+      "assets/222.jpg",
+      "assets/23.jpg",
+      "assets/24.jpg",
+      "assets/25.jpg"
+    ],
+    "pak_size": 90608852,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 138,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x2e5e07fc07e393c"
+  },
+  {
+    "name": "pakchunk174-Windows",
+    "pak_files_sample": [
+      "assets/018.svg",
+      "assets/02.jpg",
+      "assets/023.png",
+      "assets/03.jpg",
+      "assets/045.png",
+      "assets/1011.png",
+      "assets/102.jpg",
+      "assets/1026.png",
+      "assets/11.jpg",
+      "assets/1132.png"
+    ],
+    "pak_size": 92708222,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 241,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xefe6cd899d8d964c"
+  },
+  {
+    "name": "pakchunk175-Windows",
+    "pak_files_sample": [
+      "assets/020.png",
+      "assets/064.png",
+      "assets/1012.png",
+      "assets/1016.png",
+      "assets/1018.png",
+      "assets/1023.png",
+      "assets/1125.png",
+      "assets/1171.png",
+      "assets/1210.png",
+      "assets/122.jpg"
+    ],
+    "pak_size": 90550972,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 339,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xa405651cdf4e1b53"
+  },
+  {
+    "name": "pakchunk176-Windows",
+    "pak_files_sample": [
+      "assets/012.png",
+      "assets/017.png",
+      "assets/022.png",
+      "assets/04.png",
+      "assets/10.jpg",
+      "assets/1021.png",
+      "assets/105.png",
+      "assets/107.png",
+      "assets/1111.png",
+      "assets/1115.png"
+    ],
+    "pak_size": 90904201,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 455,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x36d574313771404b"
+  },
+  {
+    "name": "pakchunk177-Windows",
+    "pak_files_sample": [
+      "assets/0-same.png",
+      "assets/010.png",
+      "assets/011.png",
+      "assets/013.png",
+      "assets/014.png",
+      "assets/019.png",
+      "assets/021.png",
+      "assets/07.png",
+      "assets/074.png",
+      "assets/08.png"
+    ],
+    "pak_size": 90823090,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 657,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x266b09049b245dc1"
+  },
+  {
+    "name": "pakchunk178-Windows",
+    "pak_files_sample": [
+      "assets/0.jpg",
+      "assets/015.png",
+      "assets/018.png",
+      "assets/024.png",
+      "assets/04.jpg",
+      "assets/054.png",
+      "assets/06.png",
+      "assets/069.png",
+      "assets/0_front.png",
+      "assets/1.jpg"
+    ],
+    "pak_size": 100590910,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 1080,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x2bdcc5ec238ac328"
+  },
+  {
+    "name": "pakchunk179-Windows",
+    "pak_files_sample": [
+      "assets/02.png",
+      "assets/025.png",
+      "assets/063.png",
+      "assets/09.png",
+      "assets/0_front10.png",
+      "assets/0_front11.png",
+      "assets/0_front12.png",
+      "assets/0_front2.png",
+      "assets/0_front3.png",
+      "assets/0_front4.png"
+    ],
+    "pak_size": 101233554,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 1712,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xbceb07740cfefb9d"
+  },
+  {
+    "name": "pakchunk180-Windows",
+    "pak_files_sample": [
+      "/icons.svg",
+      "assets/-114.png",
+      "assets/-115.png",
+      "assets/-12.png",
+      "assets/-121.png",
+      "assets/-13.png",
+      "assets/-14.png",
+      "assets/-214.png",
+      "assets/-215.png",
+      "assets/-216.png"
+    ],
+    "pak_size": 101383461,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 3360,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x36cdf553b3b074ca"
+  },
+  {
+    "name": "pakchunk181-Windows",
+    "pak_files_sample": [
+      "/index.html",
+      "assets/-1.png",
+      "assets/-110.png",
+      "assets/-111.png",
+      "assets/-112.png",
+      "assets/-113.png",
+      "assets/-116.png",
+      "assets/-117.png",
+      "assets/-118.png",
+      "assets/-119.png"
+    ],
+    "pak_size": 96998232,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 7982,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xe193f192e04b9e15"
+  },
+  {
+    "name": "pakchunk182-Windows",
+    "pak_files_sample": [
+      "/ShaderTypeInfo-HassleOnline_Chunk182-PCD3D_ES31-PCD3D_ES3_1.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk182-PCD3D_SM5-PCD3D_SM5.stinfo",
+      "/ShaderTypeInfo-HassleOnline_Chunk182-PCD3D_SM6-PCD3D_SM6.stinfo"
+    ],
+    "pak_size": 2418,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/",
+    "entry_count": 3,
+    "ucas_size": 55151264,
+    "utoc_size": 109824,
+    "utoc_version": 8,
+    "utoc_entry_count": 747,
+    "utoc_block_count": 3619,
+    "utoc_flags": {
+      "compressed": true,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [
+      "Oodle"
+    ],
+    "utoc_container_id": "0xe7f386515d43467b"
+  },
+  {
+    "name": "pakchunk183-Windows",
+    "pak_files_sample": [
+      "assets/13_420_mobile.png",
+      "assets/1_420.png",
+      "assets/4202.png",
+      "assets/decor_mobile.png",
+      "assets/glare.png",
+      "assets/glow-basic.png",
+      "assets/group-basic.png",
+      "assets/group-done.png",
+      "assets/group-premium.png",
+      "assets/level-bar.png"
+    ],
+    "pak_size": 31072087,
+    "pak_version": 12,
+    "encrypted_index": false,
+    "compression_methods": [
+      "Oodle"
+    ],
+    "mount_point": "../../../HassleOnline/Content/UserInterface/Main/",
+    "entry_count": 4146,
+    "ucas_size": 64,
+    "utoc_size": 240,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 1,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": true,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0x8f7ccfc589aebb4"
+  },
+  {
+    "name": "global",
+    "ucas_size": 3543136,
+    "utoc_size": 854,
+    "utoc_version": 8,
+    "utoc_entry_count": 1,
+    "utoc_block_count": 55,
+    "utoc_flags": {
+      "compressed": false,
+      "encrypted": false,
+      "signed": false,
+      "indexed": false,
+      "on_demand": false
+    },
+    "utoc_compression": [],
+    "utoc_container_id": "0xffffffffffffffff"
+  }
+]

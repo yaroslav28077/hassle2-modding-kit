@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Forensic runtime artifacts
+snapshots/
+reports/
+unpacked/
+*.jsonl
+
+# Binaries & game archives (never commit)
+*.exe
+*.dll
+*.pak
+*.ucas
+*.utoc
+*.sig
+*.asi
+*.pyd
+*.zip
+*.7z
+*.rar
+*.log
+
+# Local personal configs
+account-auth.json
+localStorage.json
+user.json
+settings.json
+license-plates.json
+crosshair.json
