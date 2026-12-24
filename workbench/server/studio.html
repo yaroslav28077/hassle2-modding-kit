@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hassle 2.0 Studio — Живий рендер і файли</title>
+  <link rel="stylesheet" href="/__studio/studio.css">
+</head>
+<body>
+  <div class="studio-shell" id="studio-shell">
+    <aside class="sidebar" id="studio-sidebar" aria-label="Панель керування студії">
+      <header class="sidebar-hdr">
+        <div class="brand">
+          <span class="status-dot" id="status-dot" title="Очікування завантаження гри"></span>
+          <div>
+            <h1 class="brand-title">Hassle 2.0 Studio</h1>
+            <p class="brand-sub" id="status-text">1920×1080 · Завантаження…</p>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="btn-collapse" title="Повний екран (F1)" aria-label="Сховати панель">◧</button>
+      </header>
+
+      <nav class="mode-switch" aria-label="Режим студії">
+        <button type="button" class="mode-btn active" data-mode="live">Живий рендер</button>
+        <button type="button" class="mode-btn" data-mode="files">Файли і плагіни</button>
+      </nav>
+
+      <div class="sidebar-body">
+        <section class="panel-section">
+          <h2 class="sec-label">Сцени гри</h2>
+          <div class="scene-grid" id="scene-buttons">
+            <button type="button" class="scene-btn active" data-scene="driving">За кермом (HUD + Спідометр)</button>
+            <button type="button" class="scene-btn" data-scene="onfoot">Пішки (HUD)</button>
+            <button type="button" class="scene-btn" data-scene="pause">Меню паузи (ESC)</button>
+            <button type="button" class="scene-btn" data-scene="mainmenu">Головне меню (/mn)</button>
+            <button type="button" class="scene-btn" data-scene="auth">Екран входу</button>
+            <button type="button" class="scene-btn" data-scene="register">Реєстрація</button>
+            <button type="button" class="scene-btn" data-scene="inventory">Інвентар</button>
+            <button type="button" class="scene-btn" data-scene="phone">Телефон</button>
+            <button type="button" class="scene-btn" data-scene="map">Карта (M)</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 class="sec-label">Плагіни APEX (живий запуск)</h2>
+          <div class="plugin-grid">
+            <button type="button" class="chip-btn primary-chip" id="btn-apex-settings">APEX (/apex)</button>
+            <button type="button" class="chip-btn" id="btn-world-menu">Погода (/world)</button>
+            <button type="button" class="chip-btn" data-plugin="cab">Салон (1-е лице)</button>
+            <button type="button" class="chip-btn" data-plugin="market">Маркет</button>
+            <button type="button" class="chip-btn" data-plugin="dragy">Dragy</button>
+            <button type="button" class="chip-btn" data-plugin="resale">Перекуп</button>
+            <button type="button" class="chip-btn" data-plugin="radio">Магнітола</button>
+            <button type="button" class="chip-btn" id="btn-auth-music">Музика входу</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 class="sec-label">Живі показники</h2>
+          <div class="control-list">
+            <div class="slider-row">
+              <label for="inp-speed">Швидкість</label>
+              <input id="inp-speed" type="range" min="0" max="300" step="1" value="94">
+              <output id="val-speed">94</output>
+            </div>
+            <div class="slider-row">
+              <label for="inp-rpm">RPM</label>
+              <input id="inp-rpm" type="range" min="0" max="8000" step="50" value="2800">
+              <output id="val-rpm">2800</output>
+            </div>
+            <div class="slider-row">
+              <label for="inp-fuel">Пальне</label>
+              <input id="inp-fuel" type="range" min="0" max="80" step="1" value="58">
+              <output id="val-fuel">58 л</output>
+            </div>
+            <div class="slider-row">
+              <label for="inp-health">Здоров'я</label>
+              <input id="inp-health" type="range" min="0" max="100" step="1" value="88">
+              <output id="val-health">88</output>
+            </div>
+            <div class="slider-row">
+              <label for="inp-armour">Броня</label>
+              <input id="inp-armour" type="range" min="0" max="100" step="1" value="65">
+              <output id="val-armour">65</output>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="chip-btn" id="btn-autodrive">Тест-драйв</button>
+            <button type="button" class="chip-btn" id="btn-reverse">Задній хід</button>
+            <button type="button" class="chip-btn" id="btn-chat">+ Чат</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 class="sec-label">Фон сцени</h2>
+          <div class="seg-row" id="bg-buttons">
+            <button type="button" class="chip-btn active" data-bg="night">Ніч</button>
+            <button type="button" class="chip-btn" data-bg="day">День</button>
+            <button type="button" class="chip-btn" data-bg="dark">Темний</button>
+            <button type="button" class="chip-btn" data-bg="grid">Сітка</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 class="sec-label">Керування</h2>
+          <div class="btn-row">
+            <button type="button" class="chip-btn active" id="btn-mod-toggle">APEX: УВІМК</button>
+            <button type="button" class="chip-btn" id="btn-apex-compare">До / після (F9)</button>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="chip-btn" id="btn-reload">Оновити сцену</button>
+            <button type="button" class="chip-btn" id="btn-fullscreen">Повний екран</button>
+          </div>
+        </section>
+
+        <details class="dev-details">
+          <summary>Для розробника (події Cohtml)</summary>
+          <div class="dev-body">
+            <div class="dev-meta" id="dev-event-count">0 подій</div>
+            <input id="dev-filter" class="dev-input" type="text" placeholder="Фільтр подій…">
+            <div class="dev-events" id="dev-events"></div>
+            <input id="dev-event-name" class="dev-input" type="text" placeholder="Назва події">
+            <textarea id="dev-event-payload" class="dev-textarea" rows="2" placeholder='JSON, напр. [true]'></textarea>
+            <button type="button" class="wide-btn primary" id="btn-send-event">Надіслати подію</button>
+            <pre class="dev-log" id="dev-log">Очікування…</pre>
+          </div>
+        </details>
+      </div>
+    </aside>
+
+    <main class="stage" id="studio-stage">
+      <button type="button" class="float-restore" id="btn-restore" hidden title="Показати панель (F1)">
+        <span class="status-dot live"></span> Панель [F1]
+      </button>
+
+      <div class="stage-viewport" id="stage-viewport" data-bg="night">
+        <iframe
+          id="game-frame"
+          src="/game/"
+          title="Hassle 2.0 Cohtml Live Preview (1920x1080)"
+          allowtransparency="true"
+          allow="autoplay"
+        ></iframe>
+      </div>
+
+      <section class="explorer" id="studio-explorer" hidden aria-label="Оглядач файлів та плагінів">
+        <aside class="exp-nav">
+          <div class="exp-nav-hdr">
+            <span>Витягнуті файли</span>
+            <button type="button" class="icon-btn" id="btn-exp-refresh" title="Оновити каталог">↻</button>
+          </div>
+          <div class="exp-nav-scroll" id="exp-nav-list">
+            <p class="exp-muted">Завантаження…</p>
+          </div>
+        </aside>
+        <div class="exp-main" id="exp-main">
+          <p class="exp-muted">Оберіть пакет або файл ліворуч.</p>
+        </div>
+      </section>
+
+      <div class="stage-caption" id="stage-caption">1920×1080 · масштаб 100%</div>
+    </main>
+  </div>
+
+  <div class="exp-lightbox" id="exp-lightbox" hidden>
+    <div class="exp-lightbox-box">
+      <img id="exp-lightbox-img" alt="Перегляд файлу">
+      <div class="exp-lightbox-cap">
+        <span id="exp-lightbox-name"></span>
+        <button type="button" class="chip-btn" id="exp-lightbox-close">Закрити (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/__studio/studio.js"></script>
+</body>
+</html>

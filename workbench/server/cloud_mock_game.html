@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="transparent" content="true">
+  <title>Hassle 2.0 Cloud Mock Viewport (1920x1080)</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      width: 1920px; height: 1080px;
+      overflow: hidden;
+      background: transparent !important;
+      color: #f4f1e1;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    /* Stock HUD placeholders (hidden visually by APEX when enabled) */
+    .hud-info {
+      position: fixed; top: 24px; right: 28px;
+      padding: 10px 14px; border-radius: 6px;
+      background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 14px;
+    }
+    .hud-radmir-speedometer {
+      position: fixed; right: 28px; bottom: 26px;
+      padding: 12px 18px; border-radius: 8px;
+      background: rgba(0, 0, 0, 0.58); color: #ffb110; font-size: 26px; font-weight: 700;
+    }
+
+    /* Stock Chat */
+    #radmir-chat {
+      position: absolute; left: 1.66vw; top: 3.5vh; width: 34vw;
+      z-index: 25; pointer-events: auto;
+    }
+    .radmir-chat__messages-items {
+      display: flex; flex-direction: column; gap: 3px;
+      max-height: 220px; overflow-y: auto;
+      font-size: 14px; color: #eeeee6;
+    }
+    .chat-message-content { text-shadow: 0 1px 2px rgba(0,0,0,0.85); }
+    .chat-timestamp { opacity: 0.72; margin-right: 6px; font-size: 12px; }
+    .radmir-chat-input__input { margin-top: 8px; }
+    .radmir-chat-input__input input {
+      width: 100%; padding: 6px 10px;
+      border-radius: 6px; border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(0,0,0,0.45); color: #fff; font-size: 13px;
+    }
+
+    /* Stock Minimap / Radar */
+    .hud-radmir-radar-wrapper { position: fixed; bottom: 4.68vh; left: 6.58vh; z-index: 20; }
+    .hud-radmir-radar { width: 27.8vh; height: 17.2vh; position: relative; }
+    .hud-hassle-map {
+      width: 100%; height: 100%; position: relative;
+      border-radius: 14px; --border-radius: 14px;
+    }
+    .hud-hassle-map__default-border {
+      position: absolute; inset: -1px; border: 1px solid rgba(238,238,230,0.4);
+      border-radius: 15px; pointer-events: none; z-index: 4;
+    }
+    .map-mask {
+      width: 100%; height: 100%; border-radius: 14px;
+      background: #1a2230; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hud-hassle-map__rotate-wrapper {
+      width: 100%; height: 100%;
+      background: radial-gradient(circle, #2a3446 0%, #151b26 100%);
+    }
+    .hud-hassle-map__footer {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 8px 12px; display: flex; justify-content: space-between;
+      font-size: 12px; color: #eeeee6; z-index: 5; pointer-events: none;
+    }
+
+    /* Stock PC Phone geometry (31.11vh x 62.2vh, 5-col grid, column-reverse) */
+    .phone {
+      position: fixed; right: 32px; bottom: 13vh;
+      --phone-width: 31.11vh; --phone-height: 62.2vh;
+      z-index: 50; pointer-events: none;
+    }
+    .phone__body {
+      width: var(--phone-width); height: var(--phone-height);
+      background: #141416; border-radius: 2.2vh; padding: 0.45vh;
+      border: 0.18vh solid rgba(255,255,255,0.2);
+      display: flex; flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+      pointer-events: auto;
+    }
+    .phone__header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.93vh 1.1vh; font-size: 1.25vh; color: #eeeee6; flex: none;
+    }
+    .phone__screen-wrapper {
+      flex: 1 1 auto; position: relative;
+      background: #1c1917; border-radius: 1.48vh; overflow: hidden;
+      clip-path: inset(0 round 1.48vh);
+    }
+    .phone__screen { position: relative; width: 100%; height: 100%; border-radius: 1.57vh; }
+    .phone-main-screen-root { position: relative; width: 100%; height: 100%; }
+    .phone-main-screen__wallpaper {
+      position: absolute; inset: 0;
+      background: linear-gradient(160deg, #162238 0%, #0d131f 55%, #192434 100%);
+      border-radius: 1.57vh;
+    }
+    .phone-main-screen {
+      position: relative; width: 100%; height: 100%;
+      display: flex; flex-direction: column; justify-content: flex-end; padding: 0.8vh 0.37vh;
+    }
+    .phone-main-screen__apps { display: flex; justify-content: center; width: 100%; }
+    .phone-main-screen__apps-container { display: flex; flex-direction: column-reverse; width: 100%; padding: 0 0.4vh; }
+    .phone-main-screen__apps-row { display: flex; justify-content: flex-start; margin-bottom: 0.6vh; }
+    .phone-main-screen__app {
+      display: flex; flex-direction: column; align-items: center;
+      margin: 0.56vh; border-radius: 1.11vh; cursor: pointer;
+    }
+    .phone-main-screen__app-img {
+      width: 4.44vh; height: 4.44vh; border-radius: 1.05vh;
+      background: rgba(255,255,255,0.16);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.05vh; font-weight: 700; color: #fff;
+    }
+
+    /* Stock Authorization / Registration */
+    .authorization {
+      position: fixed; inset: 0; z-index: 45;
+      padding: 0 8.89vh;
+    }
+    .authorization__gradient { position: absolute; inset: 0; z-index: -1; }
+    .authorization__logo {
+      position: absolute; top: 5.93vh; left: 0; width: 100vw;
+      display: flex; justify-content: center;
+      font-size: 36px; font-weight: 800; letter-spacing: 0.14em; color: #fff;
+    }
+    .login-auth { display: flex; flex-direction: column; align-items: center; }
+    .login-head { margin-bottom: 5vh; text-align: center; }
+    .login-head__title { font-size: 4.2vh; font-weight: 700; color: #f4f1e1; }
+    .login-head__subtitle { font-size: 2vh; color: rgba(244,241,225,0.65); }
+    .login-form, .registration-form { width: 55.56vh; display: flex; flex-direction: column; gap: 18px; }
+    .authorization-field { position: relative; }
+    .authorization-field__box {
+      position: relative; display: flex; align-items: center;
+      border-bottom: 1px solid rgba(244,241,225,0.25); padding: 10px 0;
+    }
+    .authorization-field__input {
+      width: 100%; background: none; border: none; color: #fff; font-size: 2vh; outline: none;
+    }
+    .authorization-field__input-placeholder {
+      position: absolute; left: 0; top: 10px; color: rgba(244,241,225,0.55); font-size: 1.8vh;
+    }
+    .login-form__button, .registration-form__button {
+      position: relative; cursor: pointer; text-align: center;
+      padding: 1.7vh 0; font-size: 1.5vh; font-weight: 700; text-transform: uppercase;
+      background: rgba(244,241,225,0.12); color: #fff;
+    }
+    .login-form__button_active { background: #f4f1e1; color: #141414; }
+    .registration-form__button-background { position: absolute; inset: 0; background: #f4f1e1; opacity: 0.25; }
+    .registration-form__button_active .registration-form__button-background { opacity: 1; }
+    .registration-form__button-text { position: relative; z-index: 1; color: #fff; }
+    .registration__container { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .registration__title-text { font-size: 3.4vh; font-weight: 700; color: #fff; }
+    .registration-pagination { position: absolute; left: 5.93vh; bottom: 5.93vh; display: flex; gap: 12px; }
+    .registration-pagination__item { width: 8px; height: 8px; border-radius: 50%; background: #f4f1e1; opacity: 0.3; }
+    .registration-pagination__item_active { opacity: 1; }
+    .authorization__selected-pages { position: absolute; bottom: 0; left: 0; width: 100vw; display: flex; justify-content: center; }
+    .authorization__selected-page { font-size: 2.2vh; color: rgba(244,241,225,0.7); padding-bottom: 3vh; }
+
+    /* Stock InventoryNew */
+    .inventory {
+      position: fixed; inset: 0; z-index: 46;
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 0 5.885vw 2.188vw;
+      background: linear-gradient(0deg, rgba(20,20,20,0.85) 62%, transparent 180%);
+    }
+    .inventory-layout { display: flex; align-items: flex-end; gap: 2vw; }
+    .inventory-player { width: 16vw; height: 24vw; border-bottom: 1px solid rgba(244,241,225,0.25); display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 12px; }
+    .inventory-main { flex: 1; }
+    .inventory__title { font-size: 1.8vw; font-weight: 600; padding-bottom: 0.8vw; border-bottom: 1px solid rgba(244,241,225,0.25); margin-bottom: 1vw; }
+    .inv-grid { display: grid; grid-template-columns: repeat(6, 5.6vw); gap: 0.7vw; }
+    .inventory-container__slot {
+      width: 5.6vw; height: 5.6vw;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+      display: flex; align-items: center; justify-content: center; font-size: 12px; color: rgba(255,255,255,0.55);
+    }
+
+    /* Stock PauseMenu */
+    .pause-menu {
+      position: fixed; inset: 0; z-index: 47;
+      padding: 3.7vh 5.19vh 4.63vh;
+      font-style: italic;
+    }
+    .pause-menu__bg {
+      position: absolute; inset: 0; z-index: -1;
+      background: radial-gradient(45% 75% at 50% 25%, rgba(16,24,42,0.72), rgba(5,7,14,0.95));
+    }
+    .pause-menu-header { display: flex; justify-content: space-between; align-items: center; font-size: 28px; font-weight: 800; }
+    .pause-menu__main { margin-top: 4vh; width: 42vh; display: flex; flex-direction: column; gap: 1.4vh; }
+    .pause-menu-play { padding: 2.2vh; background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.12); box-shadow: 0 0.37vh 0 0 #f9b701; }
+    .pause-menu-play__play { font-size: 3.6vh; font-weight: 700; color: #fff; }
+    .pause-menu-button-top-line { height: 2px; background: rgba(255,255,255,0.2); margin: 1vh 0; }
+    .pause-menu-button {
+      padding: 1.8vh 2vh; background: rgba(255,255,255,0.07);
+      border: 2px solid rgba(255,255,255,0.12); border-radius: 6px;
+      color: #fff; font-size: 2vh; font-weight: 700; cursor: pointer;
+    }
+
+    /* Stock MainMenu */
+    .main-menu { position: fixed; inset: 0; z-index: 47; display: flex; flex-direction: column; background: rgba(1,1,6,0.94); }
+    .main-menu-header { display: flex; align-items: center; gap: 1.4vh; height: 11vh; padding: 0 5.19vh; position: relative; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .main-menu-header__tab {
+      position: relative; height: 6.4vh; padding: 0 2.4vh;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.05); color: rgba(238,238,230,0.75);
+      font-size: 1.9vh; font-weight: 700; font-style: italic; cursor: pointer;
+    }
+    .main-menu-header__tab_active { background: #ffb11033; color: #fff; }
+    .main-menu-selected-tab-line {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 0.37vh; background: #ffb110;
+    }
+    .main-menu__content { flex: 1; padding: 4vh 5.19vh; color: rgba(238,238,230,0.75); font-size: 18px; }
+
+    /* Stock FastMap */
+    .fast-map { position: fixed; inset: 0; z-index: 48; display: flex; align-items: center; justify-content: center; }
+    .fast-map__map { width: 100%; height: 100%; position: relative; background: #101622; }
+    .fast-map__map-content { width: 100%; height: 100%; position: relative; overflow: hidden; }
+    .fast-map__map-hints-bar {
+      position: absolute; bottom: 2.2vh; left: 50%; transform: translateX(-50%);
+      padding: 1.2vh 2vh; background: rgba(1,1,6,0.82); border-radius: 6px;
+      color: #fff; font-size: 14px; z-index: 5;
+    }
+  </style>
+  <script src="/__workbench/dev_shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="radmir-chat" class="radmir-chat radmir-chat_inactive">
+      <div class="radmir-chat__messages-items" id="mock-chat-items"></div>
+      <div class="radmir-chat-input__input">
+        <input id="mock-chat-input" type="text" placeholder="Чат (введите /apex, /world, /cab, /dragy, /market, /radio, /calc)">
+      </div>
+    </div>
+
+    <div class="hud-info" id="mock-hud-info">STOCK HUD · 195 104 088 ₽</div>
+    <div class="hud-radmir-speedometer" id="mock-speedo" hidden><span data-bind-value="{{Speedometer.speed}}">94</span> км/ч</div>
+
+    <div class="hud-radmir-radar-wrapper">
+      <div class="hud-radmir-radar">
+        <div class="hud-hassle-map">
+          <div class="hud-hassle-map__default-border"></div>
+          <div class="map-mask">
+            <div class="hud-hassle-map__rotate-wrapper"></div>
+          </div>
+          <div class="hud-hassle-map__footer"><span>18:35</span><span>CLOUD MOCK</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="mock-modal-root"></div>
+  </div>
+
+  <script>
+    (function () {
+      const openState = {};
+      const mockRoot = document.getElementById('mock-modal-root');
+      const mockSpeedo = document.getElementById('mock-speedo');
+      const chatItems = document.getElementById('mock-chat-items');
+
+      const hud = {
+        server: 16,
+        bonus: 2,
+        isShowLogo: true,
+        isShowRadar: true,
+        hudIsHidden: false,
+        useChat: true,
+        chatStatus: true,
+        time: { string: '18:35' },
+        meta: { show: true, fps: 144, ping: 28 },
+        info: {
+          show: true, showBars: true, isShowValues: true,
+          money: 195104088, health: 88, armour: 65, hunger: 78, stamine: 100, online: 984, id: 523,
+        },
+        radar: { show: true },
+        speedometer: {
+          show: false, fuel: 58, maxFuel: 80, fuelUnit: 'л', mileage: 42815,
+          tachometer: { rpm: 2800, maxRpm: 7200, gear: 'D3' },
+          params: { lights: true, seatBelt: true, doors: false, engine: true, checkEngine: false, turns: { left: false, right: false } },
+        },
+        openInfo() { this.info.show = true; },
+        showTime() {},
+        updateTime(t) { this.time.string = t; },
+        showSpeedometer() { this.speedometer.show = true; mockSpeedo.hidden = false; },
+        hideSpeedometer() { this.speedometer.show = false; mockSpeedo.hidden = true; },
+        showTachometer() {},
+        setTachometerData(rpm, maxRpm, gear) {
+          this.speedometer.tachometer.rpm = rpm;
+          this.speedometer.tachometer.maxRpm = maxRpm;
+          this.speedometer.tachometer.gear = gear;
+        },
+      };
+
+      const interfaces = {
+        Hud: hud,
+        InventoryNew: { setParams() {}, setItems() {} },
+        Phone: {}, PauseMenu: {}, MainMenu: {}, Authorization: {}, FastMap: {},
+      };
+
+      window.App = { $store: { commit() {} } };
+      window.getInterface = (name) => interfaces[name] || null;
+      window.getInterfaceStatus = (name) => Boolean(openState[name]);
+      window.hideInterface = (name) => { openState[name] = false; renderModal(); };
+      window.closeInterface = (name) => { openState[name] = false; renderModal(); };
+      window.openInterface = async (name, params) => {
+        openState[name] = true;
+        openState.__params = params || [];
+        renderModal(name, params || []);
+      };
+
+      function buildPhoneHtml() {
+        const makeRow = (labels) =>
+          `<div class="phone-main-screen__apps-row">` +
+          labels.map((l) => `<div class="phone-main-screen__app"><div class="phone-main-screen__app-img">${l}</div></div>`).join('') +
+          `</div>`;
+        return `
+          <div class="phone">
+            <div class="phone__body">
+              <div class="phone__header"><span>Закрыть</span><span>18:35</span></div>
+              <div class="phone__screen-wrapper">
+                <div class="phone__screen">
+                  <div class="phone-main-screen-root">
+                    <div class="phone-main-screen__wallpaper"></div>
+                    <div class="phone-main-screen">
+                      <div class="phone-main-screen__apps">
+                        <div class="phone-main-screen__apps-container">
+                          ${makeRow(['Тел', 'СМС', 'GPS', 'Такс'])}
+                          ${makeRow(['Банк', 'Авто', 'Дом', 'Биз', 'Чат'])}
+                          ${makeRow(['Квест', 'Настр', 'Форум', 'Кам'])}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      function renderModal(name, params) {
+        mockRoot.innerHTML = '';
+        if (openState.Phone) {
+          mockRoot.innerHTML = buildPhoneHtml();
+        } else if (openState.Authorization) {
+          const isReg = params && params[0] === 'register';
+          mockRoot.innerHTML = isReg ? `
+            <div class="authorization authorization_register">
+              <div class="authorization__gradient"></div>
+              <div class="authorization__logo">HASSLE 2.0</div>
+              <div class="registration">
+                <div class="registration__container">
+                  <div class="registration__title-text">Регистрация аккаунта</div>
+                  <div class="registration-form">
+                    <div class="authorization-field"><div class="authorization-field__box"><input class="authorization-field__input" type="email"><span class="authorization-field__input-placeholder">Адрес электронной почты</span></div></div>
+                    <div class="authorization-field"><div class="authorization-field__box"><input class="authorization-field__input" type="password"><span class="authorization-field__input-placeholder">Придумайте пароль</span></div></div>
+                    <div class="registration-form__button registration-form__button_active">
+                      <div class="registration-form__button-background"></div>
+                      <span class="registration-form__button-text">Далее</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="registration-pagination">
+                  <div class="registration-pagination__item registration-pagination__item_active"></div>
+                  <div class="registration-pagination__item"></div>
+                  <div class="registration-pagination__item"></div>
+                </div>
+              </div>
+              <div class="authorization__selected-pages"><div class="authorization__selected-page">Регистрация</div></div>
+            </div>` : `
+            <div class="authorization">
+              <div class="authorization__gradient"></div>
+              <div class="authorization__logo">HASSLE 2.0</div>
+              <div class="login-auth">
+                <div class="login-head">
+                  <div class="login-head__title">Добро пожаловать</div>
+                  <div class="login-head__subtitle">Demo_Player</div>
+                </div>
+                <div class="login-form">
+                  <div class="authorization-field"><div class="authorization-field__box"><input class="authorization-field__input" type="password"><span class="authorization-field__input-placeholder">Введите пароль</span></div></div>
+                  <div class="login-form__button login-form__button_active">Войти на сервер</div>
+                </div>
+              </div>
+              <div class="authorization__selected-pages"><div class="authorization__selected-page">Авторизация</div></div>
+            </div>`;
+        } else if (openState.InventoryNew) {
+          const slots = Array.from({ length: 24 }, (_, i) => `<div class="inventory-container__slot">${i + 1}</div>`).join('');
+          mockRoot.innerHTML = `
+            <div class="inventory">
+              <div class="inventory-layout">
+                <div class="inventory-player"><div class="inventory-capacity">12.5 / 45.0 кг</div></div>
+                <div class="inventory-main">
+                  <div class="inventory__title">Инвентарь · Demo_Player</div>
+                  <div class="inv-grid">${slots}</div>
+                </div>
+              </div>
+            </div>`;
+        } else if (openState.PauseMenu) {
+          mockRoot.innerHTML = `
+            <div class="pause-menu">
+              <div class="pause-menu__bg"></div>
+              <div class="pause-menu-header"><span>HASSLE 2.0</span><span>ESC</span></div>
+              <div class="pause-menu__main">
+                <div class="pause-menu-play"><div class="pause-menu-play__play">Продолжить игру</div></div>
+                <div class="pause-menu-button-top-line"></div>
+                <button type="button" class="pause-menu-button">Настройки</button>
+                <button type="button" class="pause-menu-button">Карта</button>
+                <button type="button" class="pause-menu-button">Выход</button>
+              </div>
+            </div>`;
+        } else if (openState.MainMenu) {
+          mockRoot.innerHTML = `
+            <div class="main-menu">
+              <div class="main-menu-header">
+                <div class="main-menu-header__tab main-menu-header__tab_active">Персонаж<div class="main-menu-selected-tab-line"></div></div>
+                <div class="main-menu-header__tab">Награды</div>
+                <div class="main-menu-header__tab">Магазин</div>
+                <div class="main-menu-header__tab">Улучшения</div>
+              </div>
+              <div class="main-menu__content">Облачный превью-контейнер MainMenu (cloud-mock)</div>
+            </div>`;
+        } else if (openState.FastMap) {
+          mockRoot.innerHTML = `
+            <div class="fast-map">
+              <div class="fast-map__map">
+                <div class="fast-map__map-content"></div>
+                <div class="fast-map__map-hints-bar">ESC — закрыть · M — карта · Сверху переключение 2D / 3D / Ночь</div>
+              </div>
+            </div>`;
+        }
+      }
+
+      // Wire ChatMessageAdded listener matching stock Hassle 2.0
+      if (window.engine && typeof window.engine.on === 'function') {
+        window.engine.on('ChatMessageAdded', (text, color) => {
+          const line = document.createElement('div');
+          line.className = 'chat-message-content';
+          const col = /^[0-9A-Fa-f]{6}$/.test(String(color || '')) ? '#' + color : '#FFFFFF';
+          line.style.color = col;
+          const t = new Date().toTimeString().slice(0, 8);
+          line.innerHTML = `<span class="chat-timestamp">[${t}]</span>${String(text || '')}`;
+          chatItems.appendChild(line);
+          chatItems.scrollTop = chatItems.scrollHeight;
+        });
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/__mod/mod.css" data-wb-mod="1">
+  <script src="/__mod/mod.js" data-wb-mod="1"></script>
+</body>
+</html>

@@ -4,13 +4,19 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Forensic runtime artifacts
+# Forensic & build runtime artifacts
 snapshots/
 reports/
 unpacked/
+dist/
+workbench/dist/
+workbench/plugins/
+target/
 *.jsonl
+deploy-manifest.json
+.DS_Store
 
-# Binaries & game archives (never commit)
+# Binaries & proprietary game archives/media (never commit)
 *.exe
 *.dll
 *.pak
@@ -19,6 +25,9 @@ unpacked/
 *.sig
 *.asi
 *.pyd
+*.mp3
+*.wav
+*.ogg
 *.zip
 *.7z
 *.rar
